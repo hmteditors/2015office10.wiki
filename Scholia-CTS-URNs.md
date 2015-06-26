@@ -1,9 +1,16 @@
-Main scholia	urn:cts:greekLit:tlg5026.msA.hmt:19.office10_1 
-						urn:cts:greekLit:tlg5026.msA.hmt:19.office10_2
+## Main scholia	
+urn:cts:greekLit:tlg5026.msA.hmt:19.office10_1 
+urn:cts:greekLit:tlg5026.msA.hmt:19.office10_2
 
-Intermarginal scholia	urn:cts:greekLit:tlg5026.msAim.hmt:19.office10_1
-						urn:cts:greekLit:tlg5026.msAim.hmt:19.office10_2
+## Intermarginal scholia	
+urn:cts:greekLit:tlg5026.msAim.hmt:19.office10_1
+urn:cts:greekLit:tlg5026.msAim.hmt:19.office10_2
 
-Interior scholia		urn:cts:greekLit:tlg5026.msAint.hmt:19.office10_1
-Exterior scholia		urn:cts:greekLit:tlg5026.msAext.hmt:19.office10_1
-Interlinear scholia		urn:cts:greekLit:tlg5026.msAil.hmt:19.office10_1
+## Interior scholia		
+urn:cts:greekLit:tlg5026.msAint.hmt:19.office10_1
+
+## Exterior scholia
+urn:cts:greekLit:tlg5026.msAext.hmt:19.office10_1
+
+## Interlinear scholia
+urn:cts:greekLit:tlg5026.msAil.hmt:19.office10_1
