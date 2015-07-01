@@ -40,7 +40,6 @@ Why does Hera make Zeus swear an oath? It is clear that he is not doing what she
 
 ## The Answer
 
-![bookcover][Cover]
 
 Aristotle’s intent is to assure the readers that Homer is not being inconsistent here in this passage but that instead he is calling upon a larger tradition of these stories, that came before the concept of Homer himself, and aware enough of them to craft into his poetry. 
 
@@ -121,4 +120,3 @@ By explaining away Homer's inconsistencies by calling on a larger tradition of G
 [19.527]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA022VN-0524.tif&RGN=0.478,0.2111,0.408,0.0301&WID=9000&CVT=JPEG
 [tradition]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA253VN-0755.tif&RGN=0.799,0.1615,0.056,0.0143&WID=9000&CVT=JPEG
 [Fragmentr163]: http://i.imgur.com/kKhoOru.jpg
-[Cover]: http://i.imgur.com/EmDosDL.jpg
