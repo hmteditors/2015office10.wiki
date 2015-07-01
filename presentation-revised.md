@@ -1,7 +1,7 @@
 Title about Hera and Zeus?
 
 
-And add your names!
+By Grace Anthony, Ashley Nickel, and Adam Beckwith
 
 
 
