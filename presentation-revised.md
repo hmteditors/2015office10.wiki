@@ -132,4 +132,4 @@ By explaining away Homer's inconsistencies by calling on a larger tradition of G
 [19.527]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA022VN-0524.tif&RGN=0.478,0.2111,0.408,0.0301&WID=9000&CVT=JPEG
 [tradition]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA253VN-0755.tif&RGN=0.799,0.1615,0.056,0.0143&WID=9000&CVT=JPEG
 [Fragmentr163]: https://webmail.gac.edu/imp/view.php?actionID=view_attach&id=1&uid=8431&mailbox=SU5CT1g&uniq=1435777391206
-[Cover]: https://drive.google.com/file/d/0BzZxaIpTxVUvYkJIbTRUVnp1SmxWbW9wV0dGSVNRNWU5WUZr/view?usp=sharing
+[Cover]: https://drive.google.com/file/d/0BzZxaIpTxVUvYkJIbTRUVnp1SmxWbW9wV0dGSVNRNWU5WUZr/preview
