@@ -4,8 +4,6 @@ Title about Hera and Zeus?
 By Grace Anthony, Ashley Nickel, and Adam Beckwith
 
 
-
-
 ---
 
 ## Context
@@ -26,19 +24,27 @@ By Grace Anthony, Ashley Nickel, and Adam Beckwith
 διὰ τί ἡ Ἥρα ὀμόσαι πρὸς τὸν Δία; ἢ δῆλον ὡς οὐ ποιοῦντα, ἃ ἂν φῇ. εἰ δὲ τοῦτο, διὰ τί οὐ κατανεῦσαι, ἀλλὰ καὶ ὀμόσαι ἠξίωσεν, ὡς καὶ ψευδομένου, ἂν μὴ ὀμόσῃ; ὁ δὲ ποιητής φησιν ἀληθεύειν „ὅ, τί κεν κεφαλῇ κατανεύσῃ“. τὸ μὲν οὖν ὅλον μυθῶδες· καὶ γὰρ οὐδ' ἀφ' ἑαυτοῦ ταῦτά φησιν Ὅμηρος οὐδὲ γινόμενα εἰσάγει, ἀλλ' ὡς διαδεδομένων περὶ τὴν Ἡρακλέους γένεσιν μέμνηται. 
 
 
-
 ----
 
 But come now and swear an oath to me: 
 
-Why does Hera make Zeus swear an oath? It is clear that he is not doing what she asks. If this is such, then why would he not nod an assent, but deem it worthy to swear an oath, in the belief he is lying, would he not be swearing an oath? The poet says that he (Zeus) speaks the truth ,”He nodded assent by his head”. This is therefore wholly mythological. For even Homer does not say this himself nor had he introduced it, but because he had been minded by the tradition about the birth of Herakles. 
-
-
+Why does Hera make Zeus swear an oath? It is clear that he is not doing what she asks. If this is such, why would she deem it worthy to not just assent, but to even swear an oath, in the belief that he is lying. The poet says that whatever he says to be true,”He nodded assent by his head”. This is therefore wholly mythological. For even Homer does not say this himself nor had he introduced it happening, but because he had been minded by the tradition about the birth of Herakles.
 
 
 -----
+## The Big Question 
+
+- In commentary 108, why does the Scholion need to justify Hera’s specific request for an oath from Zeus, when Homer previously states that a nod of assent from the god is sufficient enough to ensure the truth of his promise?
+
+---
+
+## The Answer
 
 
+Aristotle’s intent is to assure the readers that Homer is not being inconsistent here in this passage but that instead he is calling upon a larger tradition of these stories, that came before the concept of Homer himself, and aware enough of them to craft into his poetry. 
+
+
+---
 
 ῥητέον δὲ ὅτι καὶ ὁ μῦθος εἰκότως εἰσάγει τὴν Ἥραν ὁρκοῦσαν τὸν Δία· πάντες γὰρ περὶ ὦν ἂν φοβῶνται, μὴ ἄλλως ἀποβῇ, πολὺ τῷ ἀσφαλεῖ προέχειν πειρῶνται· διὸ καὶ ἡ Ἥρα, ἅτε οὐ περὶ μικρῶν ἀγωνιζομένη καὶ τὸν Δία εἰδυῖα ὅτι αἰσθόμενος τὸν Ἡρακλέα δουλεύοντα ὑπεραγανακτήσει, τῇ ἰσχυροτάτῃ ἀνάγκῃ κατέλαβεν αὐτόν. οὕτως Ἀριστοτέλης
 
@@ -47,18 +53,8 @@ Why does Hera make Zeus swear an oath? It is clear that he is not doing what she
 ---
 
 
-Therefore it must be said that the story suitably introduces Hera making Zeus swear an oath. For everyone, with respect to the things they fear,  fear that things will end otherwise (in a bad way). Many attempt to attain safety. And Hera too, because she is not worrying about something small and she knows that Zeus will be exceedingly vexed once he realizes that Herakles is a slave, it is of the greatest necessity to seize this from him. Such says Aristotle.  
+Therefore it must be said that the story suitably introduces Hera making Zeus swear an oath. For everyone, with respect to the things they fear, fear that things will end otherwise (in a bad way). Many attempt to attain safety. And Hera too, because she is not worrying about something small and she knows that Zeus will be exceedingly vexed once he realizes that Herakles is a slave, she constrained him with this greatest necessity. Such says Aristotle. 
 
----
-
-
-
-
----
-
-## The Big Question 
-
-- In Scholia 108, why does the Scholion need to justify Hera’s specific request for an oath from Zeus, when Homer previously states that a nod of assent from the god is sufficient enough to ensure the truth of his promise?
 
 
 ---
@@ -89,15 +85,6 @@ Lines 1.524-27
 ![524][19.524]
 ![527][19.527]
 
----
-
-## The Answer
-
-![bookcover][Cover]
-
-The Aristotle’s intent is to assure the readers that Homer is not being inconsistent here in this passage but that instead he is calling upon a larger tradition of these stories, that came before the concept of Homer himself, and aware enough of them to craft into his poetry. 
-
-![Fragment163][Fragmentr163]
 
 --- 
 
@@ -106,7 +93,7 @@ The Aristotle’s intent is to assure the readers that Homer is not being incons
 ![διαδεδομένων][tradition]
 
 
-By explaining away Homer's inconsistencies by calling on a larger tradition of Greek cultture and storytelling, this scholion is actually providing more evidence for the the theory that Homer was not a single poet. It supports the idea that there was a much larger historical and mythological convention happening in oral poetry, one that the audience would have been familiar with. 
+By explaining away Homer's inconsistencies by calling on a larger tradition of Greek culture and storytelling, this scholion is actually providing more evidence for the the theory that Homer was not a single poet. It supports the idea that there was a much larger historical and mythological convention happening in oral poetry, one that the audience would have been familiar with. 
 
 ---
 
@@ -120,7 +107,7 @@ By explaining away Homer's inconsistencies by calling on a larger tradition of G
 
 ## What's Next? 
 
-- Finding more examples of Aristotelian fragments in Venetus A and other manuscripts for comparison 
+- Finding more examples of "διὰ τί" scholia for contrast and comparison with scholion 108. 
 
 ---
 
@@ -131,5 +118,3 @@ By explaining away Homer's inconsistencies by calling on a larger tradition of G
 [19.524]:  http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA022RN-0023.tif&RGN=0.159,0.6251,0.412,0.0669&WID=9000&CVT=JPEG
 [19.527]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA022VN-0524.tif&RGN=0.478,0.2111,0.408,0.0301&WID=9000&CVT=JPEG
 [tradition]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA253VN-0755.tif&RGN=0.799,0.1615,0.056,0.0143&WID=9000&CVT=JPEG
-[Fragmentr163]: https://webmail.gac.edu/imp/view.php?actionID=view_attach&id=1&uid=8431&mailbox=SU5CT1g&uniq=1435777391206
-[Cover]: https://drive.google.com/file/d/0BzZxaIpTxVUvYkJIbTRUVnp1SmxWbW9wV0dGSVNRNWU5WUZr/preview
