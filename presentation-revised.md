@@ -1,4 +1,4 @@
-# With a nod, With an Oath
+# With a Nod, With an Oath
 ## An Inconsistency
 
 By Grace Anthony, Ashley Nickel, and Adam Beckwith
