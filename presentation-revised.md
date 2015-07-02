@@ -1,5 +1,5 @@
-Title about Hera and Zeus?
-
+With a nod, With an Oath
+## An Inconsistency
 
 By Grace Anthony, Ashley Nickel, and Adam Beckwith
 
@@ -19,44 +19,6 @@ By Grace Anthony, Ashley Nickel, and Adam Beckwith
 - [Scholion][Scholion108]
 
 
-----
-
-διὰ τί ἡ Ἥρα ὀμόσαι πρὸς τὸν Δία; ἢ δῆλον ὡς οὐ ποιοῦντα, ἃ ἂν φῇ. εἰ δὲ τοῦτο, διὰ τί οὐ κατανεῦσαι, ἀλλὰ καὶ ὀμόσαι ἠξίωσεν, ὡς καὶ ψευδομένου, ἂν μὴ ὀμόσῃ; ὁ δὲ ποιητής φησιν ἀληθεύειν „ὅ, τί κεν κεφαλῇ κατανεύσῃ“. τὸ μὲν οὖν ὅλον μυθῶδες· καὶ γὰρ οὐδ' ἀφ' ἑαυτοῦ ταῦτά φησιν Ὅμηρος οὐδὲ γινόμενα εἰσάγει, ἀλλ' ὡς διαδεδομένων περὶ τὴν Ἡρακλέους γένεσιν μέμνηται. 
-
-
-----
-
-But come now and swear an oath to me: 
-
-Why does Hera make Zeus swear an oath? It is clear that he is not doing what she asks. If this is such, why would she deem it worthy to not just assent, but to even swear an oath, in the belief that he is lying. The poet says that whatever he says to be true,”He nodded assent by his head”. This is therefore wholly mythological. For even Homer does not say this himself nor had he introduced it happening, but because he had been minded by the tradition about the birth of Herakles.
-
-
------
-## The Big Question 
-
-- In commentary 108, why does the Scholion need to justify Hera’s specific request for an oath from Zeus, when Homer previously states that a nod of assent from the god is sufficient enough to ensure the truth of his promise?
-
----
-
-## The Answer
-
-
-Aristotle’s intent is to assure the readers that Homer is not being inconsistent here in this passage but that instead he is calling upon a larger tradition of these stories, that came before the concept of Homer himself, and aware enough of them to craft into his poetry. 
-
-
----
-
-ῥητέον δὲ ὅτι καὶ ὁ μῦθος εἰκότως εἰσάγει τὴν Ἥραν ὁρκοῦσαν τὸν Δία· πάντες γὰρ περὶ ὦν ἂν φοβῶνται, μὴ ἄλλως ἀποβῇ, πολὺ τῷ ἀσφαλεῖ προέχειν πειρῶνται· διὸ καὶ ἡ Ἥρα, ἅτε οὐ περὶ μικρῶν ἀγωνιζομένη καὶ τὸν Δία εἰδυῖα ὅτι αἰσθόμενος τὸν Ἡρακλέα δουλεύοντα ὑπεραγανακτήσει, τῇ ἰσχυροτάτῃ ἀνάγκῃ κατέλαβεν αὐτόν. οὕτως Ἀριστοτέλης
-
-
-
----
-
-
-Therefore it must be said that the story suitably introduces Hera making Zeus swear an oath. For everyone, with respect to the things they fear, fear that things will end otherwise (in a bad way). Many attempt to attain safety. And Hera too, because she is not worrying about something small and she knows that Zeus will be exceedingly vexed once he realizes that Herakles is a slave, she constrained him with this greatest necessity. Such says Aristotle. 
-
-
-
 ---
 
 
@@ -69,13 +31,24 @@ Therefore it must be said that the story suitably introduces Hera making Zeus sw
 
 ----
 
+εἰ δ' άγε νῦν μοι όμοσσον
+διὰ τί ἡ Ἥρα ὀμόσαι πρὸς τὸν Δία; ἠ δῆλον ὡς οὐ ποιοῦντα, ἃ ἂν φῇ. εἰ δὲ τοῦτο, διὰ τί οὐ κατανεῦσαι, ἀλλὰ καὶ ὀμόσαι ἠξίωσεν, ὡς καὶ ψευδομένου, ἂν μὴ ὀμόσῃ; ὁ δὲ ποιητής φησιν ἀληθεύειν „ὅ, τί κεν κεφαλῇ κατανεύσῃ“. 
+
+----
+
+But come now and swear an oath to me: 
+
+Why does Hera make Zeus swear an oath? It is clear that he is not doing what she asks. If this is such, why would she deem it worthy to not just assent, but to even swear an oath, in the belief that he is lying. The poet says that whatever he says to be true,”He nodded assent by his head”.
+
+
+----
 
 ### Inconsistency 
 
-- The wording of line 19.108, when Hera is asking Zeus for an oath, has strong inconsistencies to the passage when Zeus assures Thetis of the binding principles behind a god's nod of assent, lines [1.524-26][19.524] and [1.527][19.527]
-
+- The wording of line 19.108, when Hera is asking Zeus for an oath, holds strong contradictory elements concerning  the passage when Zeus assures Thetis of the binding principles behind a god's nod of assent, lines [1.524-26][19.524] and [1.527][19.527]
 
 ---
+
 Line 19.108
 
 ![108][19.108]
@@ -86,6 +59,21 @@ Lines 1.524-27
 ![527][19.527]
 
 
+----
+
+## The Big Question 
+
+- In commentary 108, why does the Scholion need to justify Hera’s specific request for an oath from Zeus, when Homer previously states that a nod of assent from the god is sufficient enough to ensure the truth of his promise?
+
+----
+
+τὸ μὲν οὖν ὅλον μυθῶδες· καὶ γὰρ οὐδ' ἀφ' ἑαυτοῦ ταῦτά φησιν Ὅμηρος οὐδὲ γινόμενα εἰσάγει, ἀλλ' ὡς διαδεδομένων περὶ τὴν Ἡρακλέους γένεσιν μέμνηται. 
+
+---
+
+This is therefore wholly mythological. For even Homer does not say this himself nor had he introduced it happening, but because he had been minded by the tradition about the birth of Herakles.
+
+
 --- 
 
 ## What is the Evidence Really Saying? 
@@ -94,6 +82,28 @@ Lines 1.524-27
 
 
 By explaining away Homer's inconsistencies by calling on a larger tradition of Greek culture and storytelling, this scholion is actually providing more evidence for the the theory that Homer was not a single poet. It supports the idea that there was a much larger historical and mythological convention happening in oral poetry, one that the audience would have been familiar with. 
+
+
+---
+
+ῥητέον δὲ ὅτι καὶ ὁ μῦθος εἰκότως εἰσάγει τὴν Ἥραν ὁρκοῦσαν τὸν Δία· πάντες γὰρ περὶ ὦν ἂν φοβῶνται, μὴ ἄλλως ἀποβῇ, πολὺ τῷ ἀσφαλεῖ προέχειν πειρῶνται· διὸ καὶ ἡ Ἥρα, ἅτε οὐ περὶ μικρῶν ἀγωνιζομένη καὶ τὸν Δία εἰδυῖα ὅτι αἰσθόμενος τὸν Ἡρακλέα δουλεύοντα ὑπεραγανακτήσει, τῇ ἰσχυροτάτῃ ἀνάγκῃ κατέλαβεν αὐτόν. οὕτως Ἀριστοτέλης
+
+
+---
+
+
+Therefore it must be said that the story suitably introduces that Hera makes Zeus swear an oath. For everyone, with respect to the things they fear, fear that things will end otherwise (in a bad way). Many attempt to attain safety. And Hera too, because she is not worrying about something small and she knows that Zeus will be exceedingly vexed once he realizes that Herakles is a slave, she constrained him with this greatest necessity. Such says Aristotle. 
+
+
+
+---
+
+
+## The Answer
+
+
+Aristotle’s intent is to assure the readers that Homer is not being inconsistent here in this passage but that instead he is calling upon a larger tradition of these stories, that came before the concept of Homer himself, and aware enough of them to craft into his poetry. 
+
 
 ---
 
